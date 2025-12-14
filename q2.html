@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <h2 id="msg">Click Start</h2>
+
+    <button onclick="startTimer()">Start Timer</button>
+    <button onclick="stopTimer()">Stop Timer</button>
+
+    <script>
+        let timerId;
+
+        function startTimer() {
+            document.getElementById("msg").innerText = "Timer Started...";
+
+            timerId = setTimeout(() => {
+                alert("Time Up!");
+                document.getElementById("msg").innerText = "Time Up!";
+            }, 5000); 
+        }
+
+        function stopTimer() {
+            clearTimeout(timerId);
+            document.getElementById("msg").innerText = "Timer Stopped";
+        }
+    </script>
+</body>
+</html>

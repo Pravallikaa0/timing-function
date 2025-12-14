@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print Numbers</title>
+</head>
+<body>
+
+    <h2 id="output"></h2>
+
+    <script>
+        let num = 10;
+
+let timer = setInterval(() => {
+    console.log(num);
+
+    if (num === 5) {
+        clearInterval(timer);  
+    }
+
+    num--;
+}, 1000);
+    </script>
+
+</body>
+</html>
